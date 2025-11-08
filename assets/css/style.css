@@ -1,0 +1,66 @@
+/* Custom Styles for SkillCert System */
+:root {
+    --bs-primary: #007bff; /* Vibrant Blue */
+    --bs-warning: #ffc107; /* Action Yellow */
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar {
+    border-bottom: 3px solid var(--bs-warning);
+}
+
+/* Course Card Styling for Allure */
+.course-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('path/to/hero-bg.jpg') center/cover;
+    color: white;
+    padding: 80px 0;
+    margin-bottom: 40px;
+    border-radius: 15px;
+}
+
+/* Progress Bar Styling */
+.progress-bar-custom {
+    height: 12px;
+    border-radius: 6px;
+}
+
+/* Admin Panel */
+.admin-sidebar {
+    background-color: #212529;
+    color: white;
+    min-height: 80vh;
+    padding-top: 20px;
+}
+.admin-sidebar a {
+    color: #adb5bd;
+    padding: 10px 15px;
+    display: block;
+    text-decoration: none;
+}
+.admin-sidebar a:hover {
+    background-color: #343a40;
+    color: white;
+}
